@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ytap.github.io/yohtapublic/</loc></url>
+  <url><loc>https://ytap.github.io/yohtapublic/news/knot-hat-award/</loc></url>
+  <url><loc>https://ytap.github.io/yohtapublic/news/siggraph-asia-2026/</loc></url>
+  <url><loc>https://ytap.github.io/yohtapublic/news/uist-2026/</loc></url>
   <url><loc>https://ytap.github.io/yohtapublic/projects/</loc></url>
   <url><loc>https://ytap.github.io/yohtapublic/projects/avert/</loc></url>
   <url><loc>https://ytap.github.io/yohtapublic/projects/backpacker/</loc></url>
