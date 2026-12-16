@@ -1,0 +1,1 @@
+function h(t){const n=document.getElementById("footer-divider"),o=n instanceof HTMLCanvasElement?n.getContext("2d"):null;return()=>{if(o){const e=o.canvas;(e.width!==t.width||e.height!==t.height)&&(e.width=t.width,e.height=t.height),o.globalCompositeOperation="copy",o.drawImage(t,0,0)}}}export{h as f};
